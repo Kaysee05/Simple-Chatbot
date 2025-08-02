@@ -1,0 +1,27 @@
+"""Simple Chatbot :
+ask the user to type a greeting
+convert the input to lowercase for consistency
+use if/elif/else statements to respond to specific greetings
+provide a default response if the input isn't recognized
+
+#prompt the user to type a greeting
+user_greeting = input("Say somethig to the chatbot:")
+
+#convert the input to lowercase for easier comparison
+normalized_greeting = user_greeting.lower()
+
+#respond to specific greetings
+if normalized_greeting == "hello":
+  print("Hey there!👋")
+
+elif normalized_greeting == "hi":
+  print("Hi! Nice to hear from you.")
+
+elif normalized_greeting == "how are you":
+  print("I'm just a bunch of code, but feeling chatty!")
+
+elif normalized_greeting == "good morning":
+  print("Good morning🌞Hope your day's off to a great start!")
+
+else: 
+  print("Hmm, I didn't recognize that-can you try a different greeting?")
